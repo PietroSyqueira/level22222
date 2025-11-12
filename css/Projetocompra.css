@@ -1,0 +1,106 @@
+body {
+    background-image: url(/img/1.png);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.power-by_logo_name{
+    display: flex;
+    background-color: black;
+    color: white;
+    align-items: center;
+    padding: 1px;
+    gap: 50px;
+}
+
+.power-by{
+  margin-left: 25px;  
+}
+
+.img-logo{
+    width: 80px;
+}
+
+.name-game{
+    margin-left: 350px;
+    text-align: center;
+}
+
+.main-content{
+    display: flex;
+    text-align: center;
+    margin-left: 150px;
+    margin-top: 25px;
+}
+
+.trailer-game{
+    margin-left: 100px;
+    padding: 10px;
+}
+
+.informations{
+    margin-left: 150px;
+}
+
+.description{
+    max-width: 600px;
+    font-size: 25px;
+}
+
+.button-buy{
+    background-color: #c76b24;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-size: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.button-buy{
+    cursor: pointer;
+    transition: background-color;
+    transition-duration: 0.4s;
+    transition-timing-function: ease-in-out;
+}
+
+.button-buy:hover{
+      background-color: rgb(40, 202, 40);
+    transform: scale(1.05);
+}
+
+
+.lil-car_favorite{
+    display: flex;
+    font-size: 10px;
+    margin-left: 370px;
+    gap: 100px;
+    margin-top: -45px;
+}
+
+.heart-img, .car-img{
+    width: 40px;
+}
+
+.leave{
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    padding: 20px;
+}
+
+.lil-car{
+    flex-direction: column;
+    text-align: center;
+}
+
+.heart{
+    flex-direction: column;
+    text-align: center;
+}
+.return{
+    color: aliceblue;
+    text-decoration: underline;
+}

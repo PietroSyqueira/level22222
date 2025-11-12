@@ -1,0 +1,623 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #3f3076;
+
+}
+
+.cabecalho {
+    background-color: black;
+    padding: 25px 25px;
+    display: flex;
+    height: 120px;
+    overflow: hidden;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.Logo-Senai {
+    color: aliceblue;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.barra {
+    height: 40px;
+    background: aliceblue;
+    width: 2px;
+}
+
+.image-logo {
+    height: 150px;
+}
+
+.texto-ul {
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    font-family: 'Poppins', sans-serif;
+    justify-content: center;
+    color: aliceblue;
+    font-size: 1.4rem;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-logo {
+    display: flex;
+    align-items: center;
+    color: aliceblue;
+    gap: 10px;
+
+}
+
+.cor {
+    cursor: pointer;
+    color: blueviolet;
+}
+
+.image-pessoa {
+    height: 100px;
+}
+
+.login-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.image {
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+    display: block;
+    background-image: url(/IMG/BattleField.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+
+}
+
+.image h1 {
+    color: aliceblue;
+    padding-left: 233px;
+    padding-top: 440px;
+    font-size: 3.7rem;
+}
+
+.image p {
+    color: aliceblue;
+    padding-left: 235px;
+    padding-top: 5px;
+    font-size: 1.5rem;
+
+}
+
+.image h2 {
+    color: aliceblue;
+    padding-left: 235px;
+    padding-top: 5px;
+    font-size: 1.5rem;
+    padding-top: 40px;
+    text-decoration: underline;
+}
+
+.image-embreve img {
+    position: absolute;
+    height: 30px;
+    top: 330px;
+    left: 235px;
+}
+
+.ofertas {
+    display: flex;
+    gap: 200px;
+    padding-left: 100px;
+    padding-top: 200px;
+    align-items: center;
+}
+
+.ofertas p {
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+}
+
+.image1 img {
+    height: 50px;
+}
+
+.image2 img {
+    height: 50px;
+}
+
+.ofertas div:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.input {
+    height: 40px;
+    width: 500px;
+    border: none;
+    border-radius: 10px;
+}
+
+.Lançamentos h1 {
+    color: aliceblue;
+    padding-top: 300px;
+    padding-left: 200px;
+}
+
+.gaming1 img {
+    padding-top: 100px;
+    padding-left: 150px;
+    height: 350px;
+}
+
+.gaming1 p {
+    font-size: 1.6rem;
+    color: aliceblue;
+    padding-left: 150px;
+}
+
+.preco {
+    padding-top: 20px;
+}
+
+.botao {
+    margin-top: 20px;
+    margin-left: 150px;
+    border: none;
+    text-decoration: underline;
+    padding: 10px 10px;
+    background-color: #39249D;
+    color: aliceblue;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+    
+
+.gaming2 img {
+    padding-top: 100px;
+    padding-left: 100px;
+    height: 350px;
+}
+
+.gaming2 p {
+    font-size: 1.6rem;
+    color: aliceblue;
+    padding-left: 100px ;
+}
+
+.div-pai {
+    display: flex;
+}
+
+.preco2 {
+    padding-top: 50px;
+}
+
+.botao2 {
+    margin-top: 20px;
+    margin-left: 100px;
+    border: none;
+    text-decoration: underline;
+    padding: 10px 10px;
+    background-color: #39249D;
+    color: aliceblue;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.gaming3 img {
+    padding-top: 100px;
+    padding-left: 150px;
+    height: 350px;
+}
+
+.gaming3 p {
+    font-size: 1.6rem;
+    color: aliceblue;
+    padding-left: 150px;
+}
+
+.botao3 {
+    margin-top: 20px;
+    margin-left: 150px;
+    border: none;
+    text-decoration: underline;
+    padding: 10px 10px;
+    background-color: #39249D;
+    color: aliceblue;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.preco3 {
+    padding-top: 50px;
+}
+
+.gaming4 img {
+    padding-top: 100px;
+    padding-left: 150px;
+    height: 350px;
+}
+
+.gaming4 p {
+    font-size: 1.6rem;
+    color: aliceblue;
+    padding-left: 150px;
+}
+
+.preco4 {
+    padding-top: 20px;
+}
+
+.botao4 {
+    margin-top: 20px;
+    margin-left: 150px;
+    border: none;
+    text-decoration: underline;
+    padding: 10px 10px;
+    background-color: #39249D;
+    color: aliceblue;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.gaming5 img {
+    padding-top: 100px;
+    padding-left: 100px;
+    height: 350px;
+}
+
+.gaming5 p {
+    font-size: 1.6rem;
+    color: aliceblue;
+    padding-left: 100px;
+}
+
+.preco5 {
+    padding-top: 20px;
+}
+
+.botao5 {
+    margin-top: 50px;
+    margin-left: 150px;
+    border: none;
+    text-decoration: underline;
+    padding: 10px 10px;
+    background-color: #39249D;
+    color: aliceblue;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+
+.All-games h1 {
+    color: aliceblue;
+    padding-left: 150px;
+    padding-top: 100px;
+}
+
+.total-game {
+    display: flex;
+}
+
+.gaming6 img {
+    padding-top: 100px;
+    padding-left: 150px;
+    height: 350px;
+}
+
+.gaming6 p {
+    font-size: 1.6rem;
+    color: aliceblue;
+    padding-left: 150px;
+}
+
+.preco6 {
+    padding-top: 20px;
+}
+
+.gaming7 img {
+    padding-top: 100px;
+    padding-left: 150px;
+    height: 350px;
+}
+
+.gaming7 p {
+    font-size: 1.6rem;
+    color: aliceblue;
+    padding-left: 150px;
+}
+
+.preco7 {
+    padding-top: 20px;
+}
+
+.gaming8 img {
+    padding-top: 100px;
+    padding-left: 150px;
+    height: 350px;
+}
+
+.gaming8 p {
+    font-size: 1.6rem;
+    color: aliceblue;
+    padding-left: 150px;
+}
+
+.preco8 {
+    padding-top: 20px;
+}
+
+.gaming9 img {
+    padding-top: 100px;
+    padding-left: 150px;
+    height: 350px;
+}
+
+.gaming9 p {
+    font-size: 1.6rem;
+    color: aliceblue;
+    padding-left: 150px;
+}
+
+.preco9 {
+    padding-top: 20px;
+}
+
+.gaming10 img {
+    padding-top: 100px;
+    padding-left: 150px;
+    height: 400px;
+}
+
+.gaming10 p {
+    font-size: 1.6rem;
+    color: aliceblue;
+    padding-left: 150px;
+}
+
+.preco10 {
+    padding-top: 20px;
+}
+.h1{
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    padding-top: 300px;
+    font-size: 1.9rem;
+}
+
+.all {
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+    padding-top: 200px;
+    gap: 290px;
+}
+
+.icons h1 {
+    padding-left: 200px;
+    padding-top: 100px;
+    color: aliceblue;
+}
+
+.icon1 img {
+    height: 80px;
+    object-fit: contain;
+}
+
+.icon1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.icon1 p {
+    color: aliceblue;
+    font-size: 30px;
+
+}
+
+.icon2 img {
+    height: 80px;
+    object-fit: contain;
+}
+
+.icon2 p {
+    color: aliceblue;
+    font-size: 30px;
+}
+
+.icon3 img {
+    height: 80px;
+    object-fit: contain;
+}
+
+.icon3 p {
+    color: aliceblue;
+    font-size: 30px;
+
+}
+
+.icon4 img {
+    height: 80px;
+    object-fit: contain;
+}
+
+.icon4 p {
+    color: aliceblue;
+    font-size: 30px;
+}
+
+.icon1,
+.icon2,
+.icon3,
+.icon4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.icons-new {
+    display: flex;
+
+    padding-left: 100px;
+    padding-top: 200px;
+    gap: 290px;
+}
+
+.icon5,
+.icon6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+.icon5 img {
+    height: 80px;
+    object-fit: contain;
+}
+
+.icon5 p {
+    color: aliceblue;
+    font-size: 30px;
+}
+
+.icon6 img {
+    height: 80px;
+    object-fit: contain;
+}
+
+.icon6 p {
+    color: aliceblue;
+    font-size: 30px;
+}
+
+.icons {
+    width: 200px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+}
+.icon7 img{
+    height: 80px;
+    object-fit: contain;
+}
+.icon7 p{
+    color: aliceblue;
+    font-size: 30px;
+}
+.icon8 img{
+    height: 80px;
+    object-fit: contain;
+}
+.icon8 p{
+    color: aliceblue;
+    font-size: 30px;
+}
+.background{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    background-image: url(/IMG/background.png);
+    height: 1000px;
+}
+.news {
+    padding-top: 200px;
+    width: 90%;
+    max-width: 1250px;
+    margin-left: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.news-1, .news-2 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.imagem-1 img, .imagem-2 img {
+    height: 200px;
+    border-radius: 5px;
+}
+
+.news_title-1, .news_title-2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.title-1, .title-2 {
+    color: aliceblue;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.news_description-1, .news_description-2 {
+    margin-top: 5px;
+    font-size: 15px;
+    color: #ccc;
+}
+
+.all-the-end {
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+
+h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+.qr-code {
+    text-align: center;
+}
+
+.qrcode {
+    width: 60px;
+    height: 60px;
+}
+
+.description-qrCode {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 5px;
+}

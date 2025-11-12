@@ -1,0 +1,151 @@
+body{
+    background-image: url(/img/1\ \(1\).png);
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.power_senai_logo {
+    display: flex;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding: 1px 30px;
+    gap: 30px;
+}
+
+.senai {
+    margin: 0;
+    font-size: 35px;
+}
+
+.logo {
+    width: 90px;
+    margin-left: 15px;
+}
+
+.titulo {
+    margin-left: 325px;
+    text-align: center;
+    font-size: 30px;
+}
+
+
+.voltar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 20px;
+    margin-left: 40px;
+    color: #ffff;
+    text-decoration: underline;
+}
+
+.seta {
+    width: 40px;
+}
+
+.voltar p {
+    font-size: 30px;
+}
+
+
+.conteudo {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin-top: 5px;
+    margin-left: 80px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    gap: 13px;
+    margin-top: -50px;
+}
+
+.formulario h2 {
+    font-size: 22px;
+}
+
+select {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+label {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.nascimento {
+    display: flex;
+    gap: 34px;
+}
+
+.nascimento input {
+    width: 100px;
+}
+
+.lado-direito {
+    text-align: center;
+    margin-right: 25px;
+}
+
+.imagem-jogo {
+    width: 500px;
+}
+
+.preco {
+    font-size: 40px;
+}
+
+.botao-comprar {
+    background-color: #c76b24;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-size: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.botao-comprar{
+    cursor: pointer;
+    transition: background-color;
+    transition-duration: 0.4s;
+    transition-timing-function: ease-in-out;
+}
+
+.botao-comprar:hover{
+      background-color: rgb(40, 202, 40);
+    transform: scale(1.05);
+}
+
+.sumario{
+    background-color: black;
+    color: white;
+    align-items: center;
+    text-align: center;
+    margin-left: 10px;
+}
+
+.cartao_bandeira{
+    width: 370px;
+    margin-top: 10px;
+}

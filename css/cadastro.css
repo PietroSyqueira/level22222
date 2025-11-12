@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(/img/1.png);
+}
+.cabecalho{
+    display: flex;
+    align-items: center;
+    background-color: black;
+    height: 130px;
+}
+.logo img{
+    height: 200px;
+}
+.h1{
+    padding-left: 550px;
+    color: aliceblue;
+}
+.conta{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.botao-entrar{
+    cursor: pointer;
+}

@@ -1,0 +1,41 @@
+body {
+    background-image: url(/img/1\ \(1\).png);
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.logo-name {
+    background-color: #000;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 0 20px;
+}
+
+.name-game{
+    margin-left: 400px;
+}
+
+.end-buy {
+    text-align: center;
+}
+
+.img-logo {
+    width: 80px;
+}
+
+.main-content{
+    padding: 100px;
+}
+
+.txt-buy {
+    font-size: 75px;
+    padding: 30px;
+}
+
+.power-by {
+    margin-left: 30px;
+}
